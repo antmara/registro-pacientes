@@ -1,0 +1,152 @@
+/* Configuración General Básica */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0fdf4; /* Fondo menta muy clarito y pastel */
+    color: #4a3728; /* Texto color chocolate oscuro para que resalte bien */
+    padding: 30px 10px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Contenedor Principal */
+.container {
+    background-color: #ffffff;
+    max-width: 650px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 20px; /* Bordes curvados y amigables estilo kawai */
+    box-shadow: 0 8px 24px rgba(74, 55, 40, 0.08); /* Sombra suave con tono chocolate */
+    border: 3px solid #a7f3d0; /* Borde grueso color menta pastel */
+}
+
+h1 {
+    text-align: center;
+    color: #3d2b1f; /* Chocolate bien marcado */
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* Cuadros de Sección (Fieldsets) */
+fieldset {
+    border: 2px dashed #cbd5e1; /* Línea discontinua sutil */
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fbfbfb;
+}
+
+fieldset:hover {
+    border-color: #6ee7b7; /* Al pasar el mouse, el borde se vuelve menta */
+}
+
+legend {
+    font-weight: 600;
+    padding: 0 10px;
+    color: #5c4033; /* Chocolate */
+    font-size: 1.05rem;
+}
+
+/* Grupos de campos para que queden en lista hacia abajo */
+.grupo-campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.grupo-campo:last-child {
+    margin-bottom: 0;
+}
+
+label {
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #5c4033;
+}
+
+/* Inputs, Selects y Textareas */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #4a3728;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+/* Efecto focus tierno cuando haces clic en un cuadro */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #34d399; /* Verde menta encendido */
+    box-shadow: 0 0 0 4px #d1fae5; /* Destello menta suave alrededor */
+    background-color: #f9fefb;
+}
+
+/* Estilo para el Botón Registrar */
+#btn-registrar {
+    width: 100%;
+    background-color: #10b981; /* Fondo verde menta vibrante */
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+#btn-registrar:hover {
+    background-color: #059669; /* Menta un poquito más oscuro al pasar el cursor */
+    transform: translateY(-2px); /* Pequeño salto hacia arriba */
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+#btn-registrar:active {
+    transform: translateY(0);
+}
+
+/* Mensajes de Éxito o Error (Ocultos por defecto) */
+.mensaje-oculto {
+    display: none;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Alertas dinámicas que activaremos con JS */
+.mensaje-exito {
+    display: block;
+    background-color: #d1fae5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.mensaje-error {
+    display: block;
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}

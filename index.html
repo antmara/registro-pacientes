@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Pacientes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Registro Web de Pacientes</h1>
+        
+        <div id="mensaje-alerta" class="mensaje-oculto"></div>
+
+        <form id="formulario-paciente" novalidate>
+            
+            <fieldset>
+                <legend>Datos Personales</legend>
+                
+                <div class="grupo-campo">
+                    <label for="nombres">Nombres *</label>
+                    <input type="text" id="nombres" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="apellidos">Apellidos *</label>
+                    <input type="text" id="apellidos" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="dni">DNI *</label>
+                    <input type="text" id="dni" maxlength="8" placeholder="8 dígitos" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="fecha_nacimiento">Fecha de Nacimiento</label>
+                    <input type="date" id="fecha_nacimiento">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="edad">Edad</label>
+                    <input type="number" id="edad" min="0">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo">
+                        <option value="">Seleccione...</option>
+                        <option value="Masculino">Masculino</option>
+                        <option value="Femenino">Femenino</option>
+                    </select>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="celular">Celular *</label>
+                    <input type="tel" id="celular" maxlength="9" placeholder="Mínimo 9 dígitos" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="correo">Correo electrónico *</label>
+                    <input type="email" id="correo" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="distrito">Distrito</label>
+                    <input type="text" id="distrito">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="estado_civil">Estado Civil</label>
+                    <select id="estado_civil">
+                        <option value="">Seleccione...</option>
+                        <option value="Soltero/a">Soltero/a</option>
+                        <option value="Casado/a">Casado/a</option>
+                        <option value="Viudo/a">Viudo/a</option>
+                        <option value="Divorciado/a">Divorciado/a</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos Académicos</legend>
+                <div class="grupo-campo">
+                    <label for="grado_academico">Grado Académico *</label>
+                    <select id="grado_academico" required>
+                        <option value="">Cargando opciones...</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos Médicos</legend>
+                <div class="grupo-campo">
+                    <label for="enfermedad_preexistente">Enfermedad Preexistente *</label>
+                    <select id="enfermedad_preexistente" required>
+                        <option value="">Cargando opciones...</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Otros Datos</legend>
+                
+                <div class="grupo-campo">
+                    <label for="cuenta_seguro">¿Cuenta con seguro de salud?</label>
+                    <select id="cuenta_seguro">
+                        <option value="false">No</option>
+                        <option value="true">Sí</option>
+                    </select>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="tipo_seguro">Tipo de seguro</label>
+                    <input type="text" id="tipo_seguro" placeholder="Ej: EsSalud, SIS">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="observaciones">Observaciones adicionales</label>
+                    <textarea id="observaciones" rows="4"></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" id="btn-registrar">Registrar Paciente</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
